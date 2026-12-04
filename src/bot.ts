@@ -1,4 +1,5 @@
 import * as socketio from 'socket.io-client';
+import type { Socket } from 'socket.io-client';
 import Config from './config';
 import { logger } from './logger';
 import { ChatClient } from '@twurple/chat';
@@ -14,7 +15,7 @@ interface Redemption {
 
 (async () => {
     logger.info('Connecting to socket.io server:', Config.SOCKETIO_SERVER_ADDR);
-    let io: SocketIOClient.Socket;
+    let io: Socket;
     try {
         io = socketio.default(Config.SOCKETIO_SERVER_ADDR);
     }
