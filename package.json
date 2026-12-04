@@ -7,10 +7,10 @@
     "node": "26.14.0"
   },
   "scripts": {
-    "build-ts": "tsc -b",
+    "build": "tsc -b",
     "start-server": "node dist/server.js",
     "start-bot": "node dist/bot.js",
-    "watch-ts": "tsc -w",
+    "watch": "tsc -w",
     "lint": "npx eslint \"src/**\" --fix"
   },
   "repository": {
